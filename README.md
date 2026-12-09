@@ -830,7 +830,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(40)</sub></h2>
+<h2>模型、API 与算力 <sub>(44)</sub></h2>
 
 <table>
     <thead>
@@ -916,6 +916,26 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4035038d1be9bcf9dbb5a82.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://huggingface.co/spaces/AUST001/ChatGPT">huggingface.co</a></td>
         <td>😄</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/47c818c335e33654d7acf4eb.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://impact-relay.com/">Impact Relay</a></td>
+        <td>🆕第三方多模型 API 网关，提供 OpenAI 兼容接口，可查看模型目录及请求用量。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/d3e331c3c7dbf24879c47153.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://api.208314.xyz/">小辰 AI 中转站</a></td>
+        <td>🆕第三方 AI API 中转服务，提供统一接入入口、模型与价格目录及用量管理。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b967f8b43a8ce7fda8ed6a47.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://cchello.com/">CChello</a></td>
+        <td>🆕为 Windows 和 macOS 上的 Claude 桌面应用提供第三方接入和配置指南，控制台可查看按请求统计的用量。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/5ed842a3fa68b2f5170b27ac.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://niceai.dev/">NiceAI</a></td>
+        <td>🆕第三方多模型 API 中转服务，兼容 OpenAI 和 Anthropic 协议，提供公开的客户端接入文档。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8b92172a715716c88c263fa3.png" alt="" width="32" height="32"></td>
@@ -1044,7 +1064,7 @@
 
 <a name="category-5"></a>
 
-<h2>编程与开发工具 <sub>(37)</sub></h2>
+<h2>编程与开发工具 <sub>(38)</sub></h2>
 
 <table>
     <thead>
@@ -1115,6 +1135,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/2921b615ff35951d5175d7e9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://ideaiai.com/">创想AI</a></td>
         <td>免登录、免费GPT，支持GPT4，支持Midjourney绘图</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/a56021c3728fa4e3f7965379.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://aigamemakers.com/">AI Game Makers</a></td>
+        <td>🆕面向 Roblox 的 AI 游戏制作工具，可根据文字描述生成地图、脚本和界面，在网页预览后导入 Roblox Studio。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/a5aaea88e3ab4298d643f7ad.png" alt="" width="32" height="32"></td>
@@ -1243,7 +1268,7 @@
 
 <a name="category-6"></a>
 
-<h2>图像、设计与视觉创作 <sub>(35)</sub></h2>
+<h2>图像、设计与视觉创作 <sub>(38)</sub></h2>
 
 <table>
     <thead>
@@ -1341,6 +1366,21 @@
         <td>🔑AI对话、文生图、文字生成PPT</td>
     </tr>
     <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/00ec0a735b14f8dd8cafe858.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://wipeaimetadata.com/">Wipe AI Metadata</a></td>
+        <td>🆕在浏览器本地查看、清理图片中的 AI 生成信息、C2PA 内容凭据和 EXIF 定位数据。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/a5187c4d028c7febd2c69584.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://beardstyles.org/">BeardStyles</a></td>
+        <td>🆕在线胡须造型试戴工具，可用自拍生成不同造型的预览，并浏览造型图鉴。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/5c63e704349440adf904549a.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://cn.framesprite.com/">帧灵 FrameSprite</a></td>
+        <td>🆕用单张角色图生成 2D 游戏动作，可导出透明 PNG 序列帧、GIF 或精灵图。</td>
+    </tr>
+    <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/e6d51ba934c866653885b7f6.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://minimaxh3img.com/">MiniMax H3 Image</a></td>
         <td>🆕使用 MiniMax H3 Image 的独立第三方图像工具，可用文字或参考图生成和编辑图片。</td>
@@ -1432,7 +1472,7 @@
 
 <a name="category-7"></a>
 
-<h2>音频、视频与数字人 <sub>(25)</sub></h2>
+<h2>音频、视频与数字人 <sub>(26)</sub></h2>
 
 <table>
     <thead>
@@ -1468,6 +1508,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b211bd64b96bafb2b198a199.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://ai.yunyan.chat/chat">云衍AI</a></td>
         <td>🔑3.5模型永久免费。对接官网全部GPTS应用，无需自己再写提示词，一站式AI应用，AI对话，AI绘画，AI音乐，AI视频，一套全搞定！！</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/47e099401766af3afe82f60c.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://magi-2-ai.me/">magi2</a></td>
+        <td>🆕独立第三方网页视频工具，基于 MAGI-2 模型将文字或参考图片生成带声音的短视频。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/55fd896aea1c360ac203e019.png" alt="" width="32" height="32"></td>
@@ -1745,7 +1790,7 @@
 
 <a name="category-9"></a>
 
-<h2>学习、教育与科研 <sub>(13)</sub></h2>
+<h2>学习、教育与科研 <sub>(14)</sub></h2>
 
 <table>
     <thead>
@@ -1771,6 +1816,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/0a11254d6ef8e7fe4dfe6240.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://yagc.tahriver.online/">YAGC</a></td>
         <td> YAGC是一个动态的移动学习平台，提供多样化的教育资源，支持用户随时随地进行学习，促进灵活的教育方式。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/46779787b14bf621817a4f1a.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://leapsea.cn/">leapsea</a></td>
+        <td>🆕面向科研与工程的 AI 智能体平台，提供科研工作流、可复用技能与连接器，支持文献检索和数据分析。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/65e8b25f330378a3efcb7282.png" alt="" width="32" height="32"></td>
@@ -1908,7 +1958,7 @@
 
 <a name="category-11"></a>
 
-<h2>垂直应用与生活娱乐 <sub>(11)</sub></h2>
+<h2>垂直应用与生活娱乐 <sub>(12)</sub></h2>
 
 <table>
     <thead>
@@ -1924,6 +1974,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/163baeb053cbe3ccc84aded9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://character.ai/">Character.AI</a></td>
         <td>😀</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/c074e618d68c19136e1a7fa3.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://fangnster.github.io/applymentor?lang=zh">千里策 ApplyMentor</a></td>
+        <td>🆕面向求职者的开源本地工具，支持岗位整理、简历定制、投递跟踪和面试练习，可选用 AI，官网提供示例演示。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/6180213a98da63142d74f596.png" alt="" width="32" height="32"></td>
@@ -1977,7 +2032,7 @@
 
 <a name="category-12"></a>
 
-<h2>导航、资讯与社区 <sub>(59)</sub></h2>
+<h2>导航、资讯与社区 <sub>(60)</sub></h2>
 
 <table>
     <thead>
@@ -2038,6 +2093,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/0dc960e3bc13774716b4b128.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://toollist.ai/">Tool List Ai</a></td>
         <td>Find the best AI tools for every task</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/d38d147bfa55f9abea9de7c0.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://anagnoraxis.com/builds/mcpx-web-local-windows">MCPX Windows 图文教程</a></td>
+        <td>🆕Anagnoraxis 发布的中文第三方指南，介绍 MCPX 在 Windows 上的安装、连接、目录权限和操作验收。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/750dd495b838ea05ba13c59c.png" alt="" width="32" height="32"></td>
@@ -2288,4 +2348,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2026-12-06 12:34:46
+> 数据更新：2026-12-08 22:57:38
