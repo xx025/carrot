@@ -23,7 +23,7 @@
 
 <a name="category-1"></a>
 
-<h2>热门 <sub>(20)</sub></h2>
+<h2>热门 <sub>(21)</sub></h2>
 
 <table>
     <thead>
@@ -96,6 +96,11 @@
         <td>Anthropic推出的通用AI助手，擅长推理、写作、分析与编程协作。</td>
     </tr>
     <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/66cd05606b9e0e1df3ee888d.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://grok.com/">Grok</a></td>
+        <td>🌏Grok 是由 xAI 设计的免费 AI 助手</td>
+    </tr>
+    <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/163baeb053cbe3ccc84aded9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://character.ai/">Character.AI</a></td>
         <td>😀</td>
@@ -137,7 +142,7 @@
 
 <a name="category-2"></a>
 
-<h2>通用助手与智能搜索 <sub>(104)</sub></h2>
+<h2>通用助手与智能搜索 <sub>(105)</sub></h2>
 
 <table>
     <thead>
@@ -193,6 +198,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/66e2ad4ae6766f2440abf986.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://www.meta.ai/">Meta AI</a></td>
         <td>🆕Meta 的对话与创作助手。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/66cd05606b9e0e1df3ee888d.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://grok.com/">Grok</a></td>
+        <td>🌏Grok 是由 xAI 设计的免费 AI 助手</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/12e54dc47c97c1cc34dedc48.png" alt="" width="32" height="32"></td>
@@ -2383,4 +2393,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2026-12-11 00:04:02
+> 数据更新：2026-12-11 00:30:02
