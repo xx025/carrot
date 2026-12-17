@@ -681,7 +681,7 @@
 
 <a name="category-3"></a>
 
-<h2>Agent 与自动化 <sub>(28)</sub></h2>
+<h2>Agent 与自动化 <sub>(29)</sub></h2>
 
 <table>
     <thead>
@@ -764,6 +764,11 @@
         <td>Codex 应用专为多代理工作流程而设计，是代理编码的指挥中心。</td>
     </tr>
     <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/7c1c4f1994b86d190620cb2f.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://knitpcb.com/">Knit</a></td>
+        <td>🆕面向硬件工程师的 PCB 设计智能体，可在 Altium Designer 和 Cadence Allegro 中辅助布局布线，在 OrCAD Capture 中修改原理图。企业试用需申请账号。</td>
+    </tr>
+    <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/bafc0de60d001fdbddb2b3fd.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://super-agent.team/">Super Agent</a></td>
         <td>🆕个人任务助手，可在用户自己的电脑上调度 Claude Code 或 Codex，并集中查看任务进度和授权请求。</td>
@@ -835,7 +840,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(48)</sub></h2>
+<h2>模型、API 与算力 <sub>(49)</sub></h2>
 
 <table>
     <thead>
@@ -921,6 +926,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4035038d1be9bcf9dbb5a82.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://huggingface.co/spaces/AUST001/ChatGPT">huggingface.co</a></td>
         <td>😄</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ab7b1e51e3618fd64433ee9a.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://imixai.xyz/">MixAI</a></td>
+        <td>🆕第三方多模型 API 网关，可在模型广场查看支持的接口、计费分组和价格，并在工作台核对用量。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/749944704c13508445a2079d.png" alt="" width="32" height="32"></td>
@@ -2172,7 +2182,7 @@
 
 <a name="category-12"></a>
 
-<h2>导航、资讯与社区 <sub>(62)</sub></h2>
+<h2>导航、资讯与社区 <sub>(64)</sub></h2>
 
 <table>
     <thead>
@@ -2233,6 +2243,16 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/0dc960e3bc13774716b4b128.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://toollist.ai/">Tool List Ai</a></td>
         <td>Find the best AI tools for every task</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/dc543f118477f3041a408c5e.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://dshapp.ai/">DSH Explore</a></td>
+        <td>🆕AI 互动作品库，可在浏览器试玩游戏、乐器和 3D 场景，并通过 DeepSeek Harness 插件改编支持的作品。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/e192094a501cfe5c9f65353e.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://zhongzhuancha.com/transit">中转查</a></td>
+        <td>🆕汇总 AI API 中转站的公开报价、模型覆盖和退款政策，可对比近 72 小时的可用率与响应延迟。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/6ded8a1a08e025c62ab59b67.png" alt="" width="32" height="32"></td>
@@ -2498,4 +2518,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2026-12-17 11:58:00
+> 数据更新：2026-12-18 01:12:55
