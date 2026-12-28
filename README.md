@@ -845,7 +845,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(55)</sub></h2>
+<h2>模型、API 与算力 <sub>(60)</sub></h2>
 
 <table>
     <thead>
@@ -931,6 +931,31 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4035038d1be9bcf9dbb5a82.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://huggingface.co/spaces/AUST001/ChatGPT">huggingface.co</a></td>
         <td>😄</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/55cee8e4fe904e370df5f7e6.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://martllm.com/models">MartLLM</a></td>
+        <td>🆕预付费模型 API 市场，可比较不同供应商的推理报价，支持 OpenAI 兼容接口和 MCP。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/d0a16e22eec02e4c372ee0ef.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://maffiay.github.io/outbound-armor-b2b-domain-kyb-mcp/tools/llm-gpu-cost-calculator">2026-2027 LLM API &amp; GPU 成本计算器</a></td>
+        <td>🆕按请求量、输入输出 Token 和 GPU 利用率估算推理成本，对比模型 API 与自建 GPU 的盈亏平衡点。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/cc5b9dd2d29db2f1cb7c88b2.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://www.azyun.com/">AzYun</a></td>
+        <td>🆕通过统一 API 接入 OpenAI、Claude 等多家模型，提供模型价格查询与调用管理。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ed75727a4c8907ff9cab37f8.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://getapi.pro/">GetAPI</a></td>
+        <td>🆕多模态模型 API 网关，支持文本、图像、音频和视频调用，提供原生协议和提示词缓存。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ea76e937abc5bca4480be31d.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://wnapi.com/">涡牛API (WNAPI)</a></td>
+        <td>🆕面向研发团队的模型 API 服务，支持 Claude Code、Codex 和 Gemini CLI 等编程工具接入。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/43b7ef1d3f8baf62247bad45.png" alt="" width="32" height="32"></td>
@@ -1134,7 +1159,7 @@
 
 <a name="category-5"></a>
 
-<h2>编程与开发工具 <sub>(43)</sub></h2>
+<h2>编程与开发工具 <sub>(44)</sub></h2>
 
 <table>
     <thead>
@@ -1205,6 +1230,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/2921b615ff35951d5175d7e9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://ideaiai.com/">创想AI</a></td>
         <td>免登录、免费GPT，支持GPT4，支持Midjourney绘图</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/dfb3666b801df7483c74473d.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://transcriptfeed.com/">TranscriptFeed</a></td>
+        <td>🆕面向开发者的 YouTube 字幕与公开视频数据 API，支持 RAG 分块、频道监控和 MCP 接入。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/2f657bdea059fe7ff465bc46.png" alt="" width="32" height="32"></td>
@@ -2728,4 +2758,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2026-12-27 13:18:56
+> 数据更新：2026-12-28 19:08:59
