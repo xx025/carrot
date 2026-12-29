@@ -142,7 +142,7 @@
 
 <a name="category-2"></a>
 
-<h2>通用助手与智能搜索 <sub>(105)</sub></h2>
+<h2>通用助手与智能搜索 <sub>(106)</sub></h2>
 
 <table>
     <thead>
@@ -590,6 +590,11 @@
         <td>🔑 </td>
     </tr>
     <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ca8963d947bf19f189f5efea.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://wikg1018.github.io/FreeSeekApp/about">FreeSeek 畅聊</a></td>
+        <td>🆕开源 AI 聊天客户端，支持导入旧聊天备份、使用自有模型 API 继续对话及小说角色配音，提供安卓、Windows 和网页版。</td>
+    </tr>
+    <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/f04e0d95badef723065219ed.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://garyxie-ing.github.io/chattable">ChatTable 聊天桌</a></td>
         <td>🆕开源多 AI 群聊工具，可安排多个角色讨论、比较回答或辩论，公开演示无需 API 密钥。</td>
@@ -607,7 +612,7 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ce3267d3be43cf45dc7c0200.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://whizi.io/">Whizi</a></td>
-        <td>🆕多模型 AI 对话平台，可切换模型并处理文档，提供图像生成等功能，采用订阅付费。</td>
+        <td>多模型 AI 对话平台，可切换模型并处理文档，提供图像生成等功能，采用订阅付费。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/658ba9c58d3776d0fbd73d7f.png" alt="" width="32" height="32"></td>
@@ -791,7 +796,7 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/664a332c3406e1d7820462bc.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://remio.ai/">remio</a></td>
-        <td>🆕面向知识工作的桌面 AI 智能体，可搜索和利用文件、网页、会议、邮件等资料，并生成可编辑的 Word 文档、Excel 表格和 PowerPoint 演示文稿。</td>
+        <td>面向知识工作的桌面 AI 智能体，可搜索和利用文件、网页、会议、邮件等资料，并生成可编辑的 Word 文档、Excel 表格和 PowerPoint 演示文稿。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/096d6566f7adad2560935c96.png" alt="" width="32" height="32"></td>
@@ -845,7 +850,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(60)</sub></h2>
+<h2>模型、API 与算力 <sub>(62)</sub></h2>
 
 <table>
     <thead>
@@ -931,6 +936,16 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4035038d1be9bcf9dbb5a82.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://huggingface.co/spaces/AUST001/ChatGPT">huggingface.co</a></td>
         <td>😄</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/31f8cbc0894e7e4c0223b4f1.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://zhenapi.ai/">真API (ZhenAPI)</a></td>
+        <td>🆕面向开发者的多模型 API 网关，支持 Claude、GPT 和 Gemini 等模型及常用接口协议，提供公开调用文档和按量价格表。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/a94e12694938114cf04274bd.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://picode.ai/">PiCode AI</a></td>
+        <td>🆕按量计费的多模型 API 服务，统一接入 Claude、GPT 与 Gemini，并提供 Claude Code、Codex 等工具的接入文档。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/55cee8e4fe904e370df5f7e6.png" alt="" width="32" height="32"></td>
@@ -1055,12 +1070,12 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/c935d5d2450ac9d2df2e5b9e.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://beiluoxi.xyz/">北洛API</a></td>
-        <td>🆕面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。</td>
+        <td>面向开发者的第三方多模型 API 接入服务，提供 OpenAI、Claude 和 Gemini 兼容接口及用量、额度管理。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/7331d355e850d36c577ad363.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://api.yisama.asia/">YisamaAPI</a></td>
-        <td>🆕第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。</td>
+        <td>第三方多模型 API 网关，提供文本、图像和视频模型接入，支持兼容接口，并按模型和分组计费用量。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/72c682540482d4cdbcac67ee.png" alt="" width="32" height="32"></td>
@@ -1159,7 +1174,7 @@
 
 <a name="category-5"></a>
 
-<h2>编程与开发工具 <sub>(44)</sub></h2>
+<h2>编程与开发工具 <sub>(45)</sub></h2>
 
 <table>
     <thead>
@@ -1232,6 +1247,11 @@
         <td>免登录、免费GPT，支持GPT4，支持Midjourney绘图</td>
     </tr>
     <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/63a5fb1e916027a60b1c27bb.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://pagefacet.dev/">PageFacet</a></td>
+        <td>🆕提供公开网页截图、Markdown 提取、页面设计信息和站点检查，支持 REST API、MCP 与免登录网页工具。</td>
+    </tr>
+    <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/dfb3666b801df7483c74473d.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://transcriptfeed.com/">TranscriptFeed</a></td>
         <td>🆕面向开发者的 YouTube 字幕与公开视频数据 API，支持 RAG 分块、频道监控和 MCP 接入。</td>
@@ -1274,12 +1294,12 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/2b98066ee3790ed0a3817f3d.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://tesseract.dev/zh-Hans/agentic-ide">Tesseract</a></td>
-        <td>🆕桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。</td>
+        <td>桌面智能体 IDE，在同一应用中使用多种编程智能体，集成代码编辑器、终端和实时预览，可使用自己的账号或 API Key。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ed1fa80643dc09e21b1048a6.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://kliv.dev/zh">Kliv</a></td>
-        <td>🆕通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。</td>
+        <td>通过自然语言构建并托管应用的 AI 开发平台，集成数据库、用户登录、支付、邮件和自定义域名。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8a8939ad10bfdc196652a390.png" alt="" width="32" height="32"></td>
@@ -1573,7 +1593,7 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/25f77e3ef568f0d8351bd35e.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://image2ai.cloud/zh">Image2AI</a></td>
-        <td>🆕在线 AI 图像生成与图片编辑工具，支持多模型选择，按积分使用，并提供图片处理工具。</td>
+        <td>在线 AI 图像生成与图片编辑工具，支持多模型选择，按积分使用，并提供图片处理工具。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/c981ab2d265a23cd2ac6ec28.png" alt="" width="32" height="32"></td>
@@ -1812,12 +1832,12 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/f94b73e2df52c70c6afc9c5f.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://fastscribe.org/">FastScribe</a></td>
-        <td>🆕在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。</td>
+        <td>在线音视频转写工具，提供带时间戳的逐字稿、内容整理，以及 TXT、DOCX、XLSX 和 SRT 导出。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/cfc23570df8f3be871d729ca.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://mimi.yuxino.cn/">Mimi</a></td>
-        <td>🆕免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。</td>
+        <td>免费开源的实时双语字幕工具，可将系统声音转成悬浮字幕；云端语音与翻译服务需要自行配置凭证，可能按用量收费。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/d86e11988a1282bb6bb40a00.png" alt="" width="32" height="32"></td>
@@ -1881,7 +1901,7 @@
 
 <a name="category-8"></a>
 
-<h2>写作、办公与知识管理 <sub>(37)</sub></h2>
+<h2>写作、办公与知识管理 <sub>(38)</sub></h2>
 
 <table>
     <thead>
@@ -1937,6 +1957,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8051654b73095248c3c01cd3.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://aappt.opao.xyz/">opao.xyz</a></td>
         <td>🔑</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/4418312a653bc701bcee8dde.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://freeairewriter.com/">Free AI Rewriter</a></td>
+        <td>🆕提供免费的网页草稿编辑器，通过浏览器扩展对选中的英文句子或段落生成更简洁、清晰或友好的改写建议。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/f620e18cd7d10975557c1031.png" alt="" width="32" height="32"></td>
@@ -2150,12 +2175,12 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/4083214a742fd32e09957e6f.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://stylefuse.top/">StyleFuse</a></td>
-        <td>🆕面向学术写作的风格分析与改写工具，可参考范文调整表达，提供修改对照、局部重改及 Word 导出。</td>
+        <td>面向学术写作的风格分析与改写工具，可参考范文调整表达，提供修改对照、局部重改及 Word 导出。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8f184542803d72bb3833cc5f.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://aizuosha.com/howto/prompts">AI能做啥 · 中文提示词学习指南</a></td>
-        <td>🆕面向中文 AI 初学者的提示词学习指南，通过任务示例对照不同写法，说明目标、背景和交付要求的表达方式。</td>
+        <td>面向中文 AI 初学者的提示词学习指南，通过任务示例对照不同写法，说明目标、背景和交付要求的表达方式。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/0342c40a9a1f844501fe9e8a.png" alt="" width="32" height="32"></td>
@@ -2239,7 +2264,7 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/0633dc6197b0f2c11178d965.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://www.hifrank.ai/">Frank AI Researcher</a></td>
-        <td>🆕AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。</td>
+        <td>AI 客户访谈与用户研究工具，可组织语音访谈、整理访谈记录，并分析主题和情绪。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/fe75787b6df195a9589843de.png" alt="" width="32" height="32"></td>
@@ -2298,7 +2323,7 @@
 
 <a name="category-11"></a>
 
-<h2>垂直应用与生活娱乐 <sub>(18)</sub></h2>
+<h2>垂直应用与生活娱乐 <sub>(20)</sub></h2>
 
 <table>
     <thead>
@@ -2314,6 +2339,16 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/163baeb053cbe3ccc84aded9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://character.ai/">Character.AI</a></td>
         <td>😀</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/7e7ea7daa3222a5b8f42cea2.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://www.tanhuaba.com/">谈话吧</a></td>
+        <td>🆕面向成年人的中文 AI 倾听陪伴服务，提供不同风格的聊天角色、公共聊天室和付费心情写歌服务。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/3c4e3afd38c9226748838fd9.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://www.landeji.com.cn/">懒得记账 Landeji</a></td>
+        <td>🆕用语音、文字或账单截图录入日常开销，核对识别结果后入账，支持家庭与项目账本、周期记账和消费分析。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/64cefcefa0acb18fdffd4b0b.png" alt="" width="32" height="32"></td>
@@ -2402,7 +2437,7 @@
 
 <a name="category-12"></a>
 
-<h2>导航、资讯与社区 <sub>(68)</sub></h2>
+<h2>导航、资讯与社区 <sub>(70)</sub></h2>
 
 <table>
     <thead>
@@ -2465,6 +2500,16 @@
         <td>Find the best AI tools for every task</td>
     </tr>
     <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/172bb347bd1046e8530c17ca.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://www.freeaigo.com/">FreeAI Go</a></td>
+        <td>🆕按任务查找免费 AI 工具与学习资源，比较免费额度、注册要求和导出限制，并访问各工具的官方页面。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/e036f804c7ac392c8beaea77.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://codex-reset.opentunnel.asia/">Codex Reset Tracker</a></td>
+        <td>🆕汇总 Codex 全局额度重置的公开公告、观测时间与历史记录，支持按北京时间查阅和订阅 RSS。</td>
+    </tr>
+    <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/bb1f0fef132082b7970988c5.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://price.yufu.pub/official">知途 · 拾价 · AI 官方订阅比价</a></td>
         <td>🆕按地区和月付、年付周期比较 AI 官方订阅价格，提供官网与应用商店链接。</td>
@@ -2522,7 +2567,7 @@
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/3bf532c418d124f634dc87df.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://resources.packscena.com/categories/ai">资料星球 · AI 与编程资料目录</a></td>
-        <td>🆕按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。</td>
+        <td>按主题浏览中文 AI 与编程学习资料的索引，提供条目介绍和目录预览，领取方式以各条目页面为准。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b0bcff567e95e9388a2b97bf.png" alt="" width="32" height="32"></td>
@@ -2758,4 +2803,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2026-12-28 19:08:59
+> 数据更新：2026-12-29 19:14:41
