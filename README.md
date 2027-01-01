@@ -686,7 +686,7 @@
 
 <a name="category-3"></a>
 
-<h2>Agent 与自动化 <sub>(30)</sub></h2>
+<h2>Agent 与自动化 <sub>(31)</sub></h2>
 
 <table>
     <thead>
@@ -767,6 +767,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8ef93d48705083b316c15f06.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://openai.com/zh-Hans-CN/codex/">Codex</a></td>
         <td>Codex 应用专为多代理工作流程而设计，是代理编码的指挥中心。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8b99b0864ea7fba0ea31bac5.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://getomniget.com/zh">OmniGet</a></td>
+        <td>🆕开源桌面下载器，支持智能体通过本地 MCP 查询媒体信息、读取字幕和管理下载，发起下载限 macOS。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/638aa1728cfebca5c14ec8d1.png" alt="" width="32" height="32"></td>
@@ -850,7 +855,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(63)</sub></h2>
+<h2>模型、API 与算力 <sub>(64)</sub></h2>
 
 <table>
     <thead>
@@ -936,6 +941,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4035038d1be9bcf9dbb5a82.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://huggingface.co/spaces/AUST001/ChatGPT">huggingface.co</a></td>
         <td>😄</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/4b42b9b5ef48cb90b0329227.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://www.tokenbigking.com/">TokenBigKing（Token大王）</a></td>
+        <td>🆕按模型比较 AI API 中转服务商的公开报价和计费倍率。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/ab7eb2853877a4851c9f871b.png" alt="" width="32" height="32"></td>
@@ -1179,7 +1189,7 @@
 
 <a name="category-5"></a>
 
-<h2>编程与开发工具 <sub>(50)</sub></h2>
+<h2>编程与开发工具 <sub>(52)</sub></h2>
 
 <table>
     <thead>
@@ -1250,6 +1260,16 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/2921b615ff35951d5175d7e9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://ideaiai.com/">创想AI</a></td>
         <td>免登录、免费GPT，支持GPT4，支持Midjourney绘图</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/5b787fe9bad1123e3418d5cd.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://www.jyops.cn/products/aibotops.html">AibotOps 社区版</a></td>
+        <td>🆕自托管 Linux 主机监控工具，支持告警、AI 指标解读和网页 SSH 排查。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/faa27c449f7db0587dab3c4b.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://cedar15243.github.io/dingo-for-codex">DinGo 助手</a></td>
+        <td>🆕为 Windows 版 Codex 提供指令改写、续写与下一步建议，支持发送前编辑。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b01bc5e408d891f832a33dae.png" alt="" width="32" height="32"></td>
@@ -1986,7 +2006,7 @@
 
 <a name="category-8"></a>
 
-<h2>写作、办公与知识管理 <sub>(40)</sub></h2>
+<h2>写作、办公与知识管理 <sub>(41)</sub></h2>
 
 <table>
     <thead>
@@ -2042,6 +2062,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8051654b73095248c3c01cd3.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://aappt.opao.xyz/">opao.xyz</a></td>
         <td>🔑</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/e133108461b6416672756faf.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://formpine.com/skills">FormPine AI 表单助手</a></td>
+        <td>🆕用自然语言创建报名表和问卷，确认发布后可分享链接、二维码或网页嵌入代码。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/f5fe9c3cfa9227847300318e.png" alt="" width="32" height="32"></td>
@@ -2319,7 +2344,7 @@
 
 <a name="category-10"></a>
 
-<h2>营销、商业与客户服务 <sub>(24)</sub></h2>
+<h2>营销、商业与客户服务 <sub>(27)</sub></h2>
 
 <table>
     <thead>
@@ -2335,6 +2360,21 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/f538f48dd867c7f049371ee9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://www.delilegal.com/"> 得理法律大模型</a></td>
         <td>基于法律大模型开发的智慧法律系统 为用户提供“AI+律师”的解决方案</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4178fab2e7907fb5fca7737.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://translate.maxentro.cloud/">WhatsApp 外贸翻译助手</a></td>
+        <td>🆕为外贸客服提供 WhatsApp Web 双向文字翻译、语音转写和发送前译文核对。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/3b010fc7f8a76f6d13ed21b8.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://chatpine.com/skills">ChatPine AI 网站客服</a></td>
+        <td>🆕用帮助文档建立客服知识库，测试问答效果并将聊天窗口接入网站。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/df384c9f28d0b7daafe048f8.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://aizaizheli.com/">映潮AI</a></td>
+        <td>🆕根据网址、介绍或照片生成多平台推广文案、景区图文和短视频脚本。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/3d8c4af106e7566afb7c04a9.png" alt="" width="32" height="32"></td>
@@ -2453,7 +2493,7 @@
 
 <a name="category-11"></a>
 
-<h2>垂直应用与生活娱乐 <sub>(22)</sub></h2>
+<h2>垂直应用与生活娱乐 <sub>(23)</sub></h2>
 
 <table>
     <thead>
@@ -2469,6 +2509,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/163baeb053cbe3ccc84aded9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://character.ai/">Character.AI</a></td>
         <td>😀</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/42e768107af5ee701e6d429b.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://koudaiclick.com/">精灵奇想物语</a></td>
+        <td>🆕像素风放置抓宠网页游戏，支持精灵收集、闪光形态和进化。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/fbbe1636cabfe2f7a64563e2.png" alt="" width="32" height="32"></td>
@@ -2948,4 +2993,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2026-12-31 19:13:33
+> 数据更新：2027-01-01 19:06:30
