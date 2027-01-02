@@ -686,7 +686,7 @@
 
 <a name="category-3"></a>
 
-<h2>Agent 与自动化 <sub>(31)</sub></h2>
+<h2>Agent 与自动化 <sub>(32)</sub></h2>
 
 <table>
     <thead>
@@ -767,6 +767,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8ef93d48705083b316c15f06.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://openai.com/zh-Hans-CN/codex/">Codex</a></td>
         <td>Codex 应用专为多代理工作流程而设计，是代理编码的指挥中心。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/fb6710c34900f026c6953061.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://altworthy.com/agents">Altworthy MCP</a></td>
+        <td>🆕通过 MCP 查询软件替代品，比较运营方、价格、许可和资料来源。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/8b99b0864ea7fba0ea31bac5.png" alt="" width="32" height="32"></td>
@@ -855,7 +860,7 @@
 
 <a name="category-4"></a>
 
-<h2>模型、API 与算力 <sub>(64)</sub></h2>
+<h2>模型、API 与算力 <sub>(66)</sub></h2>
 
 <table>
     <thead>
@@ -941,6 +946,16 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b4035038d1be9bcf9dbb5a82.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://huggingface.co/spaces/AUST001/ChatGPT">huggingface.co</a></td>
         <td>😄</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/3525d15ec9eca7446533c200.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://55api.cc/solutions/token-calculator-zh">55API Token 费用计算器</a></td>
+        <td>🆕在浏览器中按输入输出单价、调用量和最低费用估算 API 单次成本与月度预算。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/6288d6d41972949cc88cb742.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://rootflowai.com/">RootFlowAI</a></td>
+        <td>🆕提供 Claude、GPT 和 Gemini 等模型的按量计费 API，附模型价格与编程工具接入指南。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/4b42b9b5ef48cb90b0329227.png" alt="" width="32" height="32"></td>
@@ -1189,7 +1204,7 @@
 
 <a name="category-5"></a>
 
-<h2>编程与开发工具 <sub>(52)</sub></h2>
+<h2>编程与开发工具 <sub>(53)</sub></h2>
 
 <table>
     <thead>
@@ -1260,6 +1275,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/2921b615ff35951d5175d7e9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://ideaiai.com/">创想AI</a></td>
         <td>免登录、免费GPT，支持GPT4，支持Midjourney绘图</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/1baa6c9bcd1b3bfe2eeeb2d2.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://lair.one/">Lair</a></td>
+        <td>🆕在桌面端并排使用 Claude Code、Codex 等编程工具，支持分屏对话与布局分组。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/5b787fe9bad1123e3418d5cd.png" alt="" width="32" height="32"></td>
@@ -1737,7 +1757,7 @@
 
 <a name="category-7"></a>
 
-<h2>音频、视频与数字人 <sub>(51)</sub></h2>
+<h2>音频、视频与数字人 <sub>(52)</sub></h2>
 
 <table>
     <thead>
@@ -1773,6 +1793,11 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/b211bd64b96bafb2b198a199.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://ai.yunyan.chat/chat">云衍AI</a></td>
         <td>🔑3.5模型永久免费。对接官网全部GPTS应用，无需自己再写提示词，一站式AI应用，AI对话，AI绘画，AI音乐，AI视频，一套全搞定！！</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/6b5012ef17299592782c79ba.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://genplenty.com/">GenPlenty</a></td>
+        <td>🆕用文字或图片生成短视频，支持选择模型、描述主体动作和镜头运动。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/6bf6143751f08dffaff1b709.png" alt="" width="32" height="32"></td>
@@ -2493,7 +2518,7 @@
 
 <a name="category-11"></a>
 
-<h2>垂直应用与生活娱乐 <sub>(23)</sub></h2>
+<h2>垂直应用与生活娱乐 <sub>(25)</sub></h2>
 
 <table>
     <thead>
@@ -2509,6 +2534,16 @@
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/163baeb053cbe3ccc84aded9.png" alt="" width="32" height="32"></td>
         <td width="180"><a href="https://character.ai/">Character.AI</a></td>
         <td>😀</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/497cfeb622f3574822518a82.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://nubotrip.com/">NuboTrip</a></td>
+        <td>🆕出境旅行工具箱，可查入境要求、比较漫游与 eSIM 费用、核对航班赔付条件。</td>
+    </tr>
+    <tr>
+        <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/796a68a27bd66be04a3e280f.png" alt="" width="32" height="32"></td>
+        <td width="180"><a href="https://marsdata.ai/zh-CN">MarsDataAI</a></td>
+        <td>🆕根据用户上传的聊天记录和截图整理人物档案与互动时间线，辅助分析人际关系。</td>
     </tr>
     <tr>
         <td align="center" width="48"><img src="https://ai55.cc/catalog-icons/42e768107af5ee701e6d429b.png" alt="" width="32" height="32"></td>
@@ -2993,4 +3028,4 @@
 
 [GitHub 仓库](https://github.com/xx025/carrot) · [浏览导航网站](https://ai55.cc/) · [返回分类导航](#categories)
 
-> 数据更新：2027-01-01 19:06:30
+> 数据更新：2027-01-02 19:06:17
